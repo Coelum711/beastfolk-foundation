@@ -1971,6 +1971,11 @@ const ADS = [
   { url: 'https://archiveofourown.org/works/89377326/chapters/237353241', work: ['The Room', '不〇〇就出不去的房间'], rating: 'E',
     en: { brand: 'LOCKED IN Escape Rooms', text: 'Downtown. Rooms for two. You can&rsquo;t leave until you ____.', cta: 'Book a room' },
     zh: { brand: '密室逃脱 · 市中心', text: '双人房。不〇〇就出不去。', cta: '预订房间' } },
+  /* 不幸: switched off until the AO3 work id replaces BUXING_ID.
+  { url: 'https://archiveofourown.org/works/BUXING_ID', work: ['Búxìng (Misfortune)', '不幸'], rating: 'E · Dead Dove',
+    en: { brand: 'Private Sale · Victorian with Garden', text: 'Suburbs. Fully furnished, move in today. Well below market. No previous tenant has ever moved out.', cta: 'Book a viewing' },
+    zh: { brand: '业主直售 · 带花园独栋', text: '郊区，精装即住，远低于市价。历任住户，没有一位搬走过。', cta: '预约看房' } },
+  */
 ];
 const adEl = $('ad');
 let adPick = Math.floor(Math.random() * ADS.length);
